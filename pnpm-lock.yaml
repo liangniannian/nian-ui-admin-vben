@@ -505,8 +505,8 @@ catalogs:
       specifier: ^0.1.0
       version: 0.1.0
     tinymce:
-      specifier: ^7.3.0
-      version: 7.9.2
+      specifier: ^8.5.0
+      version: 8.5.0
     tippy.js:
       specifier: ^6.3.7
       version: 6.3.7
@@ -734,7 +734,7 @@ importers:
         version: 3.4.0(vue@3.5.32(typescript@6.0.2))
       '@tinymce/tinymce-vue':
         specifier: 'catalog:'
-        version: 6.3.0(tinymce@7.9.2)(vue@3.5.32(typescript@6.0.2))
+        version: 6.3.0(tinymce@8.5.0)(vue@3.5.32(typescript@6.0.2))
       '@vben/access':
         specifier: workspace:*
         version: link:../../packages/effects/access
@@ -827,7 +827,7 @@ importers:
         version: 0.1.0
       tinymce:
         specifier: 'catalog:'
-        version: 7.9.2
+        version: 8.5.0
       video.js:
         specifier: 'catalog:'
         version: 7.21.7
@@ -923,7 +923,7 @@ importers:
         version: 3.2.38(vue@3.5.32(typescript@6.0.2))
       '@tinymce/tinymce-vue':
         specifier: 'catalog:'
-        version: 6.3.0(tinymce@7.9.2)(vue@3.5.32(typescript@6.0.2))
+        version: 6.3.0(tinymce@8.5.0)(vue@3.5.32(typescript@6.0.2))
       '@vben/access':
         specifier: workspace:*
         version: link:../../packages/effects/access
@@ -1016,7 +1016,7 @@ importers:
         version: 0.1.0
       tinymce:
         specifier: 'catalog:'
-        version: 7.9.2
+        version: 8.5.0
       video.js:
         specifier: 'catalog:'
         version: 7.21.7
@@ -1113,7 +1113,7 @@ importers:
     dependencies:
       '@tinymce/tinymce-vue':
         specifier: 'catalog:'
-        version: 6.3.0(tinymce@7.9.2)(vue@3.5.32(typescript@6.0.2))
+        version: 6.3.0(tinymce@8.5.0)(vue@3.5.32(typescript@6.0.2))
       '@vben/access':
         specifier: workspace:*
         version: link:../../packages/effects/access
@@ -1176,7 +1176,7 @@ importers:
         version: 1.19.0(vue@3.5.32(typescript@6.0.2))
       tinymce:
         specifier: 'catalog:'
-        version: 7.9.2
+        version: 8.5.0
       vue:
         specifier: ^3.5.32
         version: 3.5.32(typescript@6.0.2)
@@ -9257,6 +9257,11 @@ packages:
     cpu: [arm64]
     os: [linux]
 
+  lefthook-linux-x64@2.1.5:
+    resolution: {integrity: sha512-bqK3LrAB5l5YaCaoHk6qRWlITrGWzP4FbwRxA31elbxjd0wgNWZ2Sn3zEfSEcxz442g7/PPkEwqqsTx0kSFzpg==}
+    cpu: [x64]
+    os: [linux]
+
   lefthook-openbsd-arm64@2.1.5:
     resolution: {integrity: sha512-5aSwK7vV3A6t0w9PnxCMiVjQlcvopBP50BtmnnLnNJyAYHnFbZ0Baq5M0WkE9IsUkWSux0fe6fd0jDkuG711MA==}
     cpu: [arm64]
@@ -11354,8 +11359,8 @@ packages:
     resolution: {integrity: sha512-pn99VhoACYR8nFHhxqix+uvsbXineAasWm5ojXoN8xEwK5Kd3/TrhNn1wByuD52UxWRLy8pu+kRMniEi6Eq9Zg==}
     engines: {node: '>=12.0.0'}
 
-  tinymce@7.9.2:
-    resolution: {integrity: sha512-zS2gn2CPQmZhUqLzkhwYH+WGsx/DIRY/mS18RVzsIcuQg2lN2uzaqoHSJU6DdMUpvXBtBFnLNpumC3QrDwLBzA==}
+  tinymce@8.5.0:
+    resolution: {integrity: sha512-DnKEfPNQnOJc8Ca1roZBs/GSbkAZyIIbC4p8eHZyZQi85OSAXtiVNYMaRxo4mzsGKpa0sA4/Us4KXQkX8q7w2A==}
 
   tinypool@2.1.0:
     resolution: {integrity: sha512-Pugqs6M0m7Lv1I7FtxN4aoyToKg1C4tu+/381vH35y8oENM/Ai7f7C4StcoK4/+BSw9ebcS8jRiVrORFKCALLw==}
@@ -15638,11 +15643,11 @@ snapshots:
     transitivePeerDependencies:
       - svelte
 
-  '@tinymce/tinymce-vue@6.3.0(tinymce@7.9.2)(vue@3.5.32(typescript@6.0.2))':
+  '@tinymce/tinymce-vue@6.3.0(tinymce@8.5.0)(vue@3.5.32(typescript@6.0.2))':
     dependencies:
       vue: 3.5.32(typescript@6.0.2)
     optionalDependencies:
-      tinymce: 7.9.2
+      tinymce: 8.5.0
 
   '@tiptap/core@3.22.3(@tiptap/pm@3.22.3)':
     dependencies:
@@ -19840,6 +19845,9 @@ snapshots:
   lefthook-linux-arm64@2.1.5:
     optional: true
 
+  lefthook-linux-x64@2.1.5:
+    optional: true
+
   lefthook-openbsd-arm64@2.1.5:
     optional: true
 
@@ -19859,6 +19867,7 @@ snapshots:
       lefthook-freebsd-arm64: 2.1.5
       lefthook-freebsd-x64: 2.1.5
       lefthook-linux-arm64: 2.1.5
+      lefthook-linux-x64: 2.1.5
       lefthook-openbsd-arm64: 2.1.5
       lefthook-openbsd-x64: 2.1.5
       lefthook-windows-arm64: 2.1.5
@@ -22214,7 +22223,7 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.4)
       picomatch: 4.0.4
 
-  tinymce@7.9.2: {}
+  tinymce@8.5.0: {}
 
   tinypool@2.1.0: {}
 
